@@ -13,4 +13,5 @@ Learning Progress
 
 DEC 19, 2025
 Milestone: First 3000 XP challenge on boot.dev
-- Completed lessons 1 - 27 
+- Completed lessons 1 - 27
+- Reached Level 6
