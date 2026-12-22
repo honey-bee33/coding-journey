@@ -15,3 +15,6 @@ DEC 19, 2025
 Milestone: First 3000 XP challenge on boot.dev
 - Completed lessons 1 - 27
 - Reached Level 6
+
+DEC 21, 2025
+- I learned about functions in python. Pretty tricky but I have hope! I'm going to review and practice more tomorrow. 
