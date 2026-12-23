@@ -21,3 +21,6 @@ DEC 21, 2026
 
 DEC 22, 2026
 - Still learning to master functions on boot.dev! Made it to lesson 37. I'm not giving up ^-^
+
+DEC 23, 2026
+- I spent most of the day practicing functions until the logic finally clicked. Celebrate the small wins.
