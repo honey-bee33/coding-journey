@@ -11,10 +11,13 @@ My Goals
 
 Learning Progress
 
-DEC 19, 2025
+DEC 19, 2026
 Milestone: First 3000 XP challenge on boot.dev
 - Completed lessons 1 - 27
 - Reached Level 6
 
-DEC 21, 2025
-- I learned about functions in python. Pretty tricky but I have hope! I'm going to review and practice more tomorrow. 
+DEC 21, 2026
+- I learned about functions in python. Pretty tricky but I have hope! I'm going to review and practice more tomorrow.
+
+DEC 22, 2026
+- Still learning to master functions on boot.dev! Made it to lesson 37. I'm not giving up ^-^
