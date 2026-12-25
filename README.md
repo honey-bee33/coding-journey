@@ -24,3 +24,6 @@ DEC 22, 2026
 
 DEC 23, 2026
 - I spent most of the day practicing functions until the logic finally clicked. Celebrate the small wins.
+
+DEC 24, 2026
+- I can't continue boot.dev without paying so I went to freeCodecamp and I built my first photo gallery using python!!
