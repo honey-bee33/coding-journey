@@ -28,5 +28,8 @@ DEC 23, 2026
 DEC 24, 2026
 - I can't continue boot.dev without paying so I went to freeCodecamp and I built my first photo gallery using python!!
 
-DEC 26. 2026
-- Today I completed 10 lessons on freeCodecamp! I built a student report card printer using print, type and isinstance. 
+DEC 26, 2026
+- Today I completed 10 lessons on freeCodecamp! I built a student report card printer as a part of the unit project.
+
+DEC 28, 2026
+- Spent about 3 hours coding on freeCodecamp and built an employee card and an employee profile Validator. I think I'm starting to get into the flow of things!
