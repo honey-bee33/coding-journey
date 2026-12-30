@@ -7,7 +7,7 @@ My Goals
 - Improve my problem solving skills
 - Build practical projects
 - Learn to develop AI powered applications
-- Eventually build my own AI workflow automation platform
+- Eventually build my own software
 
 Learning Progress
 
@@ -33,3 +33,6 @@ DEC 26, 2026
 
 DEC 28, 2026
 - Spent about 3 hours coding on freeCodecamp and built an employee card and an employee profile Validator. I think I'm starting to get into the flow of things!
+
+DEC 29, 2026
+- Very tired today but I managed to build a bill splitter in freeCodecamp! Things are getting easier by the day and my typing has definitely improved. I'm going to celebrate with cake tonight!
